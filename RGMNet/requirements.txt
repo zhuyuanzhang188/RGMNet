@@ -1,0 +1,26 @@
+## Environment
+
+The models were implemented using PyTorch. EEG preprocessing and model evaluation were conducted in the following environments.
+
+### Model Environment
+
+- Operating system: Ubuntu (WSL2)
+- Python: 3.10.20
+- PyTorch: 2.6.0
+- CUDA: 11.8
+- cuDNN: 9.1.0
+- Mamba-SSM: 2.3.1
+- Causal-Conv1D: 1.6.1
+- GPU: NVIDIA GeForce GTX 1650
+
+### Preprocessing Environment
+
+- Operating system: Windows
+- Python: 3.9.25
+- NumPy: 1.26.4
+- SciPy: 1.13.1
+- STFT: 0.5.2
+
+The package dependencies are listed in `requirements.txt` and `requirements_preprocessing.txt`.
+
+
