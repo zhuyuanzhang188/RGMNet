@@ -91,7 +91,7 @@ class TestUtilities(unittest.TestCase):
                 rows.append(dict(file_name=filename, window_start_sec=i*15.,
                     window_center_sec=i*15.+7.5, seizure_id=sid, seizure_onset_sec=onset,
                     eval_y=label, prob=.9))
-        m, alarms = eval_alarm(pd.DataFrame(rows), threshold=.4, k=8, n=10,
+        m, alarms = eval_alarm(pd.DataFrame(rows), threshold=.50, k=8, n=10,
             refractory_min=30, sop_min=30, sph_min=5, numts_sec=15)
         self.assertEqual(len(alarms), 2)
         self.assertEqual(m['n_predicted_seizures'], 1)
@@ -166,7 +166,7 @@ def main():
     p.add_argument('--output', type=Path)
     p.add_argument('--device', default='cuda' if torch.cuda.is_available() else 'cpu')
     p.add_argument('--batch_size', type=int, default=32)
-    p.add_argument('--threshold', type=float, default=.40)
+    p.add_argument('--threshold', type=float, default=.50)
     p.add_argument('--window-seconds', type=float, default=15.)
     p.add_argument('--alarm-k', type=int, default=8)
     p.add_argument('--alarm-n', type=int, default=10)
