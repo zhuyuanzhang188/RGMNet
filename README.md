@@ -86,7 +86,7 @@ The default evaluation settings are:
 | Parameter | Value |
 | --- | --- |
 | Window length | 15 s |
-| Probability threshold | 0.40 |
+| Probability threshold | 0.50 |
 | K-of-N | 8-of-10 |
 | SOP | 30 min |
 | SPH | 5 min |
